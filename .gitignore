@@ -76,9 +76,8 @@ jspm_packages/
 .nuxt
 dist
 
-# Gatsby files
-.cache/
-public
+node_modules
+
 
 # Storybook build outputs
 .out

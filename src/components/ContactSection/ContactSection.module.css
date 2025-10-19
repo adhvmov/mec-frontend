@@ -120,15 +120,15 @@
   color: #333;
 }
 
-.inputDark:focus, .textareaDark:focus { outline: none; border-color: #3498db; box-shadow: 0 0 0 3px rgba(52,152,219,.1); }
+.inputDark:focus, .textareaDark:focus { outline: none; border-color: #e74c3c; box-shadow: 0 0 0 3px rgba(231,76,60,.1); }
 
 .inputError {
-  border-color: #3498db;
+  border-color: #e74c3c;
 }
 
 .error {
   display: block;
-  color: #3498db;
+  color: #e74c3c;
   font-size: 12px;
   margin-top: 6px;
 }

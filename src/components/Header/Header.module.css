@@ -62,7 +62,7 @@
 }
 
 .utilityBtn:hover {
-  color: #3498db;
+  color: #e74c3c;
 }
 
 .navBar {
@@ -90,7 +90,7 @@
 
 .logoIcon {
   font-size: 28px;
-  color: #3498db;
+  color: #e74c3c;
 }
 
 .logoText {
@@ -119,7 +119,7 @@
 
 .navLink:hover,
 .navLink.active {
-  color: #3498db;
+  color: #e74c3c;
 }
 
 .navRight {
@@ -147,7 +147,7 @@
   position: absolute;
   top: -8px;
   right: -8px;
-  background-color: #3498db;
+  background-color: #e74c3c;
   color: white;
   border-radius: 50%;
   width: 20px;
